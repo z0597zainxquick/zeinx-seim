@@ -1,4 +1,4 @@
-# 🛡️ ZEINX CYBER SIEM --------------- love zein)
+# 🛡️ ZEINX CYBER SIEM --------------- l)
 **With ZEINX SIEM, you can learn SOC safely.**
 
 ZEINX SIEM is a real-world, lightweight Security Information and Event Management (SIEM) platform designed to help cybersecurity students and aspiring Blue Teamers practice log analysis, threat detection, and incident response hands-on in a safe, transparent environment.
